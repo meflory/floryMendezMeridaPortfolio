@@ -1,7 +1,7 @@
 ---
 layout: page
-title: project 1
-description: with background image
+title: Intro to Robotics!
+description: A couple of projects to allow me to see the interconnection between Mechanical, Electrical, 
 img: assets/img/12.jpg
 importance: 1
 category: work
